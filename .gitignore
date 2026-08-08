@@ -1,0 +1,13 @@
+(
+echo node_modules/
+echo .env
+echo .env.local
+echo npm-debug.log*
+echo package-lock.json
+echo *.log
+echo database/bootstrap/
+echo database/meta/
+echo structure.txt
+echo .DS_Store
+echo Thumbs.db
+)> .gitignore

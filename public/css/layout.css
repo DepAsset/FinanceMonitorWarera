@@ -1,0 +1,17 @@
+/* Layout styles */
+body {
+    background-color: var(--color-navy);
+    background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    background-size: 30px 30px;
+    color: var(--color-steel);
+    font-family: var(--font-primary);
+    overflow-x: hidden;
+}
+
+#main-content {
+    transition: margin-left 0.3s ease-in-out;
+    padding: 1.5rem;
+    margin-left: 16rem; /* Default sidebar width */
+    margin-top: 4rem; /* Navbar height */
+}

@@ -1,0 +1,68 @@
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+    <!-- Cash Panel -->
+    <div id="cash-panel" class="stat-panel stat-panel--cash">
+        <div class="stat-panel__icon">
+            <!-- Treasure chest icon placeholder -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gem"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M12 22V9"/><path d="m2 9 10-6 10 6"/></svg>
+        </div>
+        <div class="stat-panel__info">
+            <span class="stat-panel__title">Cash on Hand</span>
+            <span id="cash-value" class="stat-panel__value"></span>
+        </div>
+    </div>
+
+    <!-- Net Worth Panel -->
+    <div id="net-worth-panel" class="stat-panel stat-panel--net-worth">
+        <div class="stat-panel__icon">
+             <!-- Bank icon placeholder -->
+             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-landmark"><path d="M22 13V6l-10-5L2 6v7"/><path d="M12 22V10"/><path d="M2 13h20"/><path d="M4 22V10"/><path d="M20 22V10"/><path d="m15 13-3-3-3 3"/><path d="m9 17 3 3 3-3"/></svg>
+        </div>
+        <div class="stat-panel__info">
+            <span class="stat-panel__title">Net Worth</span>
+            <span id="net-worth-value" class="stat-panel__value"></span>
+        </div>
+    </div>
+
+    <!-- Inventory Value Panel -->
+    <div id="inventory-value-panel" class="stat-panel stat-panel--inventory">
+        <div class="stat-panel__icon">
+            <!-- Crate icon placeholder -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-archive"><path d="M20 5v14H4V5"/><path d="M10 9h4"/><path d="M8 3h8v2H8z"/></svg>
+        </div>
+        <div class="stat-panel__info">
+            <span class="stat-panel__title">Inventory Value</span>
+            <span id="inventory-value" class="stat-panel__value"></span>
+        </div>
+    </div>
+
+    <!-- Resource Types Panel -->
+    <div id="resource-types-panel" class="stat-panel stat-panel--resources">
+        <div class="stat-panel__icon">
+            <!-- Resources icon placeholder -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.84l8.57 3.9a2 2 0 0 0 1.66 0l8.57-3.9a1 1 0 0 0 0-1.84Z"/><path d="m22 17.65-8.57 3.9a2 2 0 0 1-1.66 0L3.2 17.65"/><path d="m22 12.65-8.57 3.9a2 2 0 0 1-1.66 0L3.2 12.65"/></svg>
+        </div>
+        <div class="stat-panel__info">
+            <span class="stat-panel__title">Resource Types</span>
+            <span id="resource-types-value" class="stat-panel__value"></span>
+        </div>
+    </div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-6 mt-6">
+    <div class="lg:col-span-2 panel">
+        <div class="panel-header">
+            <h3 class="panel-title">Transaction Types</h3>
+        </div>
+        <div class="panel-body">
+            <canvas id="transaction-types-chart"></canvas>
+        </div>
+    </div>
+    <div class="lg:col-span-3 panel">
+        <div class="panel-header">
+            <h3 class="panel-title">Recent Activity</h3>
+        </div>
+        <div id="activity-feed" class="panel-body">
+            <!-- Activity feed will be loaded here -->
+        </div>
+    </div>
+</div>

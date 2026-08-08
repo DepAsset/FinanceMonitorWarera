@@ -1,0 +1,29 @@
+{
+  "name": "finance-trial",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "import": "node scripts/bootstrapImport.js",
+    "download": "node scripts/downloadTransactions.js",
+    "replay": "node scripts/replay.js",
+    "dev": "node server.js",
+    "css": "npx @tailwindcss/cli -i ./public/src/input.css -o ./public/css/style.css",
+    "watch": "npx @tailwindcss/cli -i ./public/src/input.css -o ./public/css/style.css --watch"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "cors": "^2.8.6",
+    "daisyui": "^5.7.16",
+    "date-fns": "^4.4.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "lucide": "^1.30.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.3",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.3.3"
+  }
+}

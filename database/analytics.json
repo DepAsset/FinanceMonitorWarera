@@ -1,0 +1,14 @@
+{
+  "donation": {
+    "count": 6846,
+    "money": 167361.2484888889
+  },
+  "trading": {
+    "count": 3189,
+    "money": 310388.9609999995
+  },
+  "countryMoneyTransfer": {
+    "count": 70,
+    "money": 142296.64500001
+  }
+}

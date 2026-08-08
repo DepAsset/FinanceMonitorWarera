@@ -1,0 +1,29 @@
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <!-- Analytics Panels -->
+    <div id="total-donations-panel" class="stat-panel stat-panel--donations"></div>
+    <div id="total-trades-panel" class="stat-panel stat-panel--trades"></div>
+    <div id="total-transfers-panel" class="stat-panel stat-panel--transfers"></div>
+    <div id="most-traded-panel" class="stat-panel stat-panel--most-traded"></div>
+    <div id="largest-donation-panel" class="stat-panel stat-panel--largest-donation"></div>
+    <div id="daily-activity-panel" class="stat-panel stat-panel--daily-activity"></div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
+    <!-- Charts -->
+    <div class="panel">
+        <div class="panel-header">
+            <h3 class="panel-title">Donations vs Trades</h3>
+        </div>
+        <div class="panel-body">
+            <canvas id="donations-vs-trades-chart"></canvas>
+        </div>
+    </div>
+    <div class="panel">
+        <div class="panel-header">
+            <h3 class="panel-title">Transaction Volume</h3>
+        </div>
+        <div class="panel-body">
+            <canvas id="transaction-volume-chart"></canvas>
+        </div>
+    </div>
+</div>

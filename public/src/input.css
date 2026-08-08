@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "../css/variables.css";
+@import "../css/layout.css";
+@import "../css/components.css";
+@import "../css/animations.css";
